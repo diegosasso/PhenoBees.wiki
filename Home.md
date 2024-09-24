@@ -48,3 +48,32 @@ New tools for analyzing comparative semantic data will be developed. More detail
 
 If you are interested in learning more about this project, semantic data, and the comparative tools that will be developed in the near future, please contact: Diego S. Porto via diego.sassoporto@helsinki.fi.
 
+## Suggested references
+[[1](https://doi.org/10.1038/nrg2897)] Houle, D., Govindaraju, D. R., & Omholt, S. (2010). Phenomics: the next challenge. Nature reviews genetics, 11(12), 855-866.
+
+[[2](https://doi.org/10.1371/journal.pbio.1002033)] Deans, A. R., Lewis, S. E., Huala, E., Anzaldo, S. S., Ashburner, M., Balhoff, J. P., ... & Mabee, P. (2015). Finding our way through phenotypes. PLoS biology, 13(1), e1002033.
+
+[[3](https://doi.org/10.1371/journal.pcbi.1008376)] Thessen, A. E., Walls, R. L., Vogt, L., Singer, J., Warren, R., Buttigieg, P. L., ... & Haendel, M. A. (2020). Transforming the study of organisms: Phenomic data models and knowledge bases. PLoS computational biology, 16(11), e1008376.
+
+[[4](https://doi.org/10.1371/journal.pone.0010500)] Balhoff, J. P., Dahdul, W. M., Kothari, C. R., Lapp, H., Lundberg, J. G., Mabee, P., ... & Vision, T. J. (2010). Phenex: ontological annotation of phenotypic diversity. PloS one, 5(5), e10500.
+
+[[5](https://doi.org/10.1093/molbev/msv223)] Edmunds, R. C., Su, B., Balhoff, J. P., Eames, B. F., Dahdul, W. M., Lapp, H., ... & Westerfield, M. (2015). Phenoscape: identifying candidate genes for evolutionary phenotypes. Molecular biology and evolution, 33(1), 13-24.
+
+[[6](https://doi.org/10.1186/s13326-019-0204-6)] Vogt, L. (2019). Organizing phenotypic data—a semantic data model for anatomy. Journal of biomedical semantics, 10, 1-14.
+
+[7] Michener (2007). The bees of the world. JHU press.
+
+[[8](https://www.discoverlife.org/mp/20q?guide=Apoidea_species)] Ascher, J.S., & Pickering, J. (2020). Discover Life bee species guide and world checklist, (Hymenoptera: Apoidea: Anthophila).
+
+[[9](https://doi.org/10.1016/j.cub.2020.10.053)] Orr, M. C., Hughes, A. C., Chesters, D., Pickering, J., Zhu, C. D., & Ascher, J. S. (2021). Global patterns and drivers of bee distribution. Current Biology, 31(3), 451-458.
+
+[[10](https://doi.org/10.1038/nature20588)] Potts, S. G., Imperatriz-Fonseca, V., Ngo, H. T., Aizen, M. A., Biesmeijer, J. C., Breeze, T. D., ... & Vanbergen, A. J. (2016). Safeguarding pollinators and their values to human well-being. Nature, 540(7632), 220-229.
+
+[[11](https://doi.org/10.1016/j.cub.2023.07.005)] Almeida, E. A., Bossert, S., Danforth, B. N., Porto, D. S., Freitas, F. V., Davis, C. C., ... & Pie, M. R. (2023). The evolutionary history of bees in time and space. Current biology, 33(16), 3409-3422.
+
+[[12](https://doi.org/10.1111/gcb.13921)] Harrison, T., Gibbs, J., & Winfree, R. (2018). Forest bees are replaced in agricultural and urban landscapes by native species with different phenologies and life‐history traits. Global Change Biology, 24(1), 287-296.
+
+[[13](https://doi.org/10.1038/sdata.2016.18)] Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M., Baak, A., ... & Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific data, 3(1), 1-9.
+
+
+
