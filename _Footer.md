@@ -1,3 +1,3 @@
 # Funding
 
-* Academy of Finland (grant: 362624)
+## Academy of Finland (grant: 362624)
