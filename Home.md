@@ -17,15 +17,15 @@ The PhenoBees project constitute an effort to build a proof-of-concept knowledge
 
 The PhenoBees workflow and knowledgebase will be developed based on a few key principles:
 
-1. Fairness. Phenotypic data annotations and semantic tools should be made FAIR compliant [[13](https://doi.org/10.1038/sdata.2016.18)].
+**1. Fairness.** Phenotypic data annotations and semantic tools should be made FAIR compliant [[13](https://doi.org/10.1038/sdata.2016.18)].
 
-2. Additivity. There is no need to “reinvent the wheel”. Phenotypic data annotations should reuse available ontologies as much as possible (e.g., see: [OBO Foundry](https://obofoundry.org/)). Similarly, whenever possible, semantic tools should incorporate and expand on available methods, technologies, and infrastructure.
+**2. Additivity.** There is no need to “reinvent the wheel”. Phenotypic data annotations should reuse available ontologies as much as possible (e.g., see: [OBO Foundry](https://obofoundry.org/)). Similarly, whenever possible, semantic tools should incorporate and expand on available methods, technologies, and infrastructure.
 
-3. Modularity. Phenotypic semantic data and semantic tools produced in this project should be able to be reused/redeployed in other studies and/or software applications.
+**3. Modularity.** Phenotypic semantic data and semantic tools produced in this project should be able to be reused/redeployed in other studies and/or software applications.
 
-4. Simplicity. New tools developed in this project should be intuitive and accessible to everyone. The semantic workflow and knowledgebase should be easy-to-access and easy-to-use to scientists with varied backgrounds in programming and diverse research interests (e.g., taxonomy, ecology, genetics).
+**4. Simplicity.** New tools developed in this project should be intuitive and accessible to everyone. The semantic workflow and knowledgebase should be easy-to-access and easy-to-use to scientists with varied backgrounds in programming and diverse research interests (e.g., taxonomy, ecology, genetics).
 
-5. Community. Everyone can contribute. This project aims to foster collaborations among researchers from different taxonomic groups (e.g., primarily bees, but experts on other groups are welcomed) and domains of knowledge to build a community around the application of semantic data in comparative biology. Anyone interested in contributing to phenotypic data annotation and/or development of semantic tools can help.
+**5. Community.** Everyone can contribute. This project aims to foster collaborations among researchers from different taxonomic groups (e.g., primarily bees, but experts on other groups are welcomed) and domains of knowledge to build a community around the application of semantic data in comparative biology. Anyone interested in contributing to phenotypic data annotation and/or development of semantic tools can help.
 
 
 A summary of the main steps involved in the project development are presented below (see also the diagram below, steps S1-S4).
