@@ -11,7 +11,9 @@ The PhenoBees project constitute an effort to build a proof-of-concept knowledge
 
 # The PhenoBees workflow and knowledgebase.
 
-<<LOGO>>
+<p align="center">
+  <img src="https://github.com/diegosasso/PhenoBees/blob/main/images/phenobees_logo.png" width="300" title="PhenoBees logo">
+</p> 
 
 The PhenoBees workflow and knowledgebase will be developed based on a few key principles:
 
@@ -28,7 +30,9 @@ The PhenoBees workflow and knowledgebase will be developed based on a few key pr
 
 A summary of the main steps involved in the project development are presented below (see also the diagram below, steps S1-S4).
 
-<<DIAGRAM>>
+<p align="center">
+  <img src="https://github.com/diegosasso/PhenoBees/blob/main/images/phenobees_diagram.png" width="1200" title="PhenoBees logo">
+</p> 
 
 ### Step 1
 Phylogenetic character statements will be translated to phenotypic semantic statements using the modelling computer language [PhenoScript](https://github.com/sergeitarasov/PhenoScript/wiki). Primary data sources will include published phylogenetic character matrices and comparative morphological descriptions. The initial morphological dataset will be enriched with potential genetic, ecological, and environmental data available; complementary phenotypic information (e.g., functional traits); and additional sources (e.g., photographs). A common semantic data model, metadata standards, and annotation protocol for phenotypic trait data will be discussed and developed. Guidelines and recommendations for publications producing new phenotypic semantic statements will be provided.
